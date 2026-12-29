@@ -1,193 +1,164 @@
 
-
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Campus Life - Vinothini Segaran</title>
+    <title>My Campus Life | My Resume</title>
 
     <style>
         * {
-            margin: 0;
-            padding: 0;
             box-sizing: border-box;
         }
 
         body {
-            font-family: 'Segoe UI', Arial, sans-serif;
-            background-color: #F6F3ED;
-            color: #19283B;
-            line-height: 1.7;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f7f5f0;
+            color: #263238;
+            line-height: 1.6;
         }
 
         header {
-            background-color: #101D30;
-            padding: 20px;
+            background-color: #172b4d;
+            color: white;
             text-align: center;
+            padding: 35px 15px;
         }
 
         header h1 {
-            color: #E8D7B5;
-            font-family: Georgia, serif;
-            font-size: 22px;
-            letter-spacing: 3px;
+            margin: 0;
+            font-size: 32px;
         }
 
         nav {
-            background-color: #101D30;
-            padding: 15px;
+            background-color: #243b5a;
+            padding: 14px;
             text-align: center;
-            border-top: 1px solid #344052;
         }
 
         nav a {
-            color: #E8E1D5;
+            color: white;
             text-decoration: none;
             margin: 0 12px;
-            font-size: 14px;
+            font-weight: bold;
         }
 
         nav a:hover {
-            color: #D6B77A;
+            color: #e6c98b;
         }
 
-        .container {
+        main {
             max-width: 1100px;
-            margin: 35px auto;
-            padding: 20px;
+            margin: auto;
+            padding: 25px;
         }
 
-        .page-heading {
-            text-align: center;
-            margin-bottom: 35px;
-        }
-
-        .page-heading h2 {
-            font-family: Georgia, serif;
-            font-size: 36px;
-            color: #19283B;
-        }
-
-        .subtitle {
-            color: #A48656;
-            letter-spacing: 3px;
-            font-size: 13px;
-        }
-
-        .section {
+        section {
             background-color: white;
-            padding: 30px;
-            margin-bottom: 30px;
-            border-radius: 12px;
-            box-shadow: 0 5px 20px rgba(16, 29, 48, 0.06);
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.07);
         }
 
-        .section h2 {
-            font-family: Georgia, serif;
-            color: #19283B;
-            font-size: 25px;
-            margin-bottom: 10px;
-        }
-
-        .section p {
-            color: #68717C;
-            margin-bottom: 18px;
+        h2 {
+            color: #172b4d;
+            border-bottom: 2px solid #c6a96b;
+            padding-bottom: 8px;
         }
 
         .table-wrap {
             overflow-x: auto;
-            margin-top: 20px;
         }
 
         .campus-table {
             width: 100%;
-            min-width: 750px;
             border-collapse: collapse;
-            text-align: center;
+            margin-top: 15px;
+            min-width: 650px;
         }
 
         .campus-table caption {
-            font-size: 17px;
             font-weight: bold;
-            color: #A48656;
-            padding: 12px;
+            color: #172b4d;
+            padding: 10px;
         }
 
         .campus-table th,
         .campus-table td {
-            border: 1px solid #D5D9DE;
-            padding: 12px 10px;
+            border: 1px solid #d5d5d5;
+            padding: 12px;
+            text-align: center;
         }
 
-        .campus-table thead th {
-            background-color: #19283B;
+        .campus-table thead {
+            background-color: #172b4d;
             color: white;
         }
 
-        .campus-table tbody tr:nth-child(even) {
-            background-color: #EDF3F8;
-        }
-
         .campus-table tbody th {
-            background-color: #E8E1D5;
-            color: #19283B;
-            white-space: nowrap;
+            background-color: #e9edf3;
+            color: #172b4d;
         }
 
-        .lecture {
-            background-color: #DCEAF5;
+        .campus-table tbody tr:nth-child(even) {
+            background-color: #f8f8f8;
+        }
+
+        .class {
+            background-color: #e7edf7;
         }
 
         .study {
-            background-color: #F5EBD6;
+            background-color: #f8efd9;
         }
 
-        .free {
-            color: #68717C;
-            font-style: italic;
+        .campus-gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+            margin-top: 20px;
         }
 
-        .activity-image {
-            margin-top: 25px;
-            text-align: center;
+        .campus-gallery figure {
+            flex: 1 1 300px;
+            margin: 0;
         }
 
-        .activity-image svg {
+        .campus-gallery img {
             width: 100%;
-            max-width: 650px;
-            height: auto;
+            height: 230px;
+            object-fit: cover;
             border-radius: 10px;
         }
 
-        .activity-image figcaption {
-            color: #68717C;
-            font-size: 13px;
-            margin-top: 8px;
+        figcaption {
+            text-align: center;
+            color: #555;
+            padding: 8px;
+            font-size: 14px;
         }
 
         footer {
-            background-color: #101D30;
-            color: #C7BDAE;
+            background-color: #172b4d;
+            color: white;
             text-align: center;
-            padding: 25px;
-            margin-top: 40px;
-            font-size: 13px;
+            padding: 18px;
         }
 
         @media (max-width: 600px) {
             nav a {
                 display: inline-block;
-                margin: 6px 8px;
+                margin: 6px;
             }
 
-            .page-heading h2 {
-                font-size: 29px;
+            main {
+                padding: 12px;
             }
 
-            .section {
-                padding: 20px;
+            section {
+                padding: 15px;
             }
         }
     </style>
@@ -195,319 +166,203 @@
 
 <body>
 
-    <header>
-        <h1>MY STUDENT PROFILE</h1>
-    </header>
+<header>
+    <h1>My Campus Life</h1>
+    <p>My learning journey at Universiti Selangor (UNISEL)</p>
+</header>
 
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="education.html">Education</a>
-        <a href="skills.html">Skills</a>
-        <a href="projects.html">Projects</a>
-        <a href="contact.html">Contact</a>
-        <a href="campus.html">CAMPUS</a>
-    </nav>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="education.html">Education</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+    <a href="campus.html">CAMPUS</a>
+</nav>
 
-    <main class="container">
+<main>
 
-        <div class="page-heading">
-            <p class="subtitle">MY UNIVERSITY EXPERIENCE</p>
-            <h2>My Campus Life</h2>
-        </div>
+    <section>
+        <h2>Welcome to My Campus Life</h2>
+        <p>
+            Campus life is an important part of my university journey.
+            As a Bachelor of Computer Science (Hons) student at UNISEL,
+            I spend my time attending classes, learning new subjects
+            and developing my knowledge and skills.
+        </p>
 
-        <section class="section">
-
-            <h2>Weekly Lecture/Lab Timetable</h2>
-
-            <p>
-                My weekly university timetable includes lectures
-                and academic sessions from Monday to Friday.
-                Free periods can be used for revision,
-                independent study and assignment discussions.
-            </p>
-
-            <div class="table-wrap">
-
-                <table class="campus-table">
-
-                    <caption>Monday to Friday Weekly Timetable</caption>
-
-                    <thead>
-                        <tr>
-                            <th scope="col">Time</th>
-                            <th scope="col">Monday</th>
-                            <th scope="col">Tuesday</th>
-                            <th scope="col">Wednesday</th>
-                            <th scope="col">Thursday</th>
-                            <th scope="col">Friday</th>
-                        </tr>
-                    </thead>
-
-                    <tbody>
-
-                        <tr>
-                            <th scope="row">9–10 am</th>
-                            <td class="free">Free Period</td>
-                            <td class="free">Free Period</td>
-                            <td rowspan="2" class="lecture">
-                                IAS1233<br>Operating System
-                            </td>
-                            <td class="free">Free Period</td>
-                            <td class="free">Free Period</td>
-                        </tr>
-
-                        <tr>
-                            <th scope="row">10–11 am</th>
-                            <td class="free">Free Period</td>
-                            <td class="lecture">FMS1113</td>
-                            <td class="free">Free Period</td>
-                            <td class="free">Free Period</td>
-                        </tr>
-
-                        <tr>
-                            <th scope="row">11 am–12 pm</th>
-                            <td class="free">Free Period</td>
-                            <td class="lecture">Maths</td>
-                            <td class="lecture">FMS1113</td>
-                            <td class="free">Free Period</td>
-                            <td class="free">Free Period</td>
-                        </tr>
-
-                        <tr>
-                            <th scope="row">12–1 pm</th>
-                            <td rowspan="2" class="lecture">
-                                IAS1123<br>Programming Methodology<br>Lecture
-                            </td>
-                            <td class="free">Free Period</td>
-                            <td class="lecture">Maths</td>
-                            <td rowspan="2" class="lecture">
-                                IAS1233<br>Operating System
-                            </td>
-                            <td class="free">Free Period</td>
-                        </tr>
-
-                        <tr>
-                            <th scope="row">1–2 pm</th>
-                            <td class="free">Free Period</td>
-                            <td class="lecture">
-                                IAS1123<br>Programming Methodology
-                            </td>
-                            <td class="free">Free Period</td>
-                        </tr>
-
-                        <tr>
-                            <th scope="row">2–3 pm</th>
-                            <td class="free">Free Period</td>
-                            <td class="free">Free Period</td>
-                            <td class="lecture">
-                                IAS1123<br>Programming Methodology
-                            </td>
-                            <td rowspan="2" class="lecture">
-                                ICS1113<br>Introduction to Computer Science
-                            </td>
-                            <td class="free">Free Period</td>
-                        </tr>
-
-                        <tr>
-                            <th scope="row">3–4 pm</th>
-                            <td class="free">Free Period</td>
-                            <td class="free">Free Period</td>
-                            <td class="lecture">
-                                IAS1113<br>Introduction to Web Design
-                            </td>
-                            <td class="lecture">
-                                ICS1113<br>Introduction to Computer Science
-                            </td>
-                        </tr>
-
-                        <tr>
-                            <th scope="row">4–5 pm</th>
-                            <td class="free">Free Period</td>
-                            <td class="free">Free Period</td>
-                            <td class="lecture">
-                                IAS1113<br>Introduction to Web Design
-                            </td>
-                            <td class="lecture">
-                                UCS1132<br>Principles of Big Data
-                            </td>
-                            <td class="free">Free Period</td>
-                        </tr>
-
-                        <tr>
-                            <th scope="row">5–6 pm</th>
-                            <td class="free">Free Period</td>
-                            <td class="lecture">MPU3152</td>
-                            <td class="lecture">
-                                IAS1113<br>Introduction to Web Design
-                            </td>
-                            <td class="lecture">Data Analysis with AI</td>
-                            <td class="free">Free Period</td>
-                        </tr>
-
-                        <tr>
-                            <th scope="row">6–7 pm</th>
-                            <td class="free">Free Period</td>
-                            <td class="lecture">Philosophy and Current Issues</td>
-                            <td class="lecture">
-                                IAS1113<br>Introduction to Web Design
-                            </td>
-                            <td class="free">Free Period</td>
-                            <td class="free">Free Period</td>
-                        </tr>
-
-                        <tr>
-                            <th scope="row">Flexible study time</th>
-                            <td colspan="5" class="study">
-                                Revision / Independent Study / Study Circle /
-                                Assignment Discussion / Breaks
-                            </td>
-                        </tr>
-
-                    </tbody>
-
-                </table>
-
-            </div>
-
-            <p>
-                Note: Flexible study activities can be arranged
-                during available free periods.
-            </p>
-
-        </section>
-
-        <section class="section">
-
-            <h2>Campus Activities</h2>
-
-            <p>
-                University activities provide opportunities to develop
-                leadership, communication, teamwork and organisational skills.
-            </p>
-
-            <div class="table-wrap">
-
-                <table class="campus-table">
-
-                    <caption>Campus Activity Log</caption>
-
-                    <thead>
-                        <tr>
-                            <th scope="col">Date / Week</th>
-                            <th scope="col">Activity</th>
-                            <th scope="col">Category</th>
-                            <th scope="col">Role</th>
-                            <th scope="col">What I Learned</th>
-                        </tr>
-                    </thead>
-
-                    <tbody>
-
-                        <tr>
-                            <td>11 October 2026</td>
-                            <td>THE ENLIGHTEN MIND Forum</td>
-                            <td>University Event</td>
-                            <td>Team Leader and Moderator</td>
-                            <td>
-                                Developed leadership, communication,
-                                teamwork and event organisation skills.
-                            </td>
-                        </tr>
-
-                        <tr>
-                            <td>To be completed</td>
-                            <td>Actual outdoor activity</td>
-                            <td>Outdoor / Recreation</td>
-                            <td>To be completed</td>
-                            <td>To be completed after participation.</td>
-                        </tr>
-
-                        <tr>
-                            <td>To be completed</td>
-                            <td>Actual club or society activity</td>
-                            <td>Extracurricular</td>
-                            <td>To be completed</td>
-                            <td>To be completed after participation.</td>
-                        </tr>
-
-                    </tbody>
-
-                </table>
-
-            </div>
-
-            <figure class="activity-image">
-
-                <svg viewBox="0 0 650 260"
-                     xmlns="http://www.w3.org/2000/svg"
-                     role="img"
-                     aria-labelledby="campus-title">
-
-                    <title id="campus-title">
-                        Self-created illustration of a university campus building
-                    </title>
-
-                    <rect width="650" height="260" fill="#EDF3F8"/>
-
-                    <circle cx="540" cy="55" r="28" fill="#E8D7B5"/>
-
-                    <path d="M0 205 Q160 175 320 205 T650 195 V260 H0Z"
-                          fill="#D9EEE7"/>
-
-                    <rect x="125" y="105" width="400" height="110"
-                          fill="#FFFFFF" stroke="#19283B" stroke-width="3"/>
-
-                    <path d="M100 105 L325 35 L550 105Z"
-                          fill="#19283B"/>
-
-                    <rect x="285" y="140" width="80" height="75"
-                          fill="#E8D7B5" stroke="#19283B" stroke-width="2"/>
-
-                    <rect x="155" y="130" width="65" height="48"
-                          fill="#B9D8E8" stroke="#19283B" stroke-width="2"/>
-
-                    <rect x="430" y="130" width="65" height="48"
-                          fill="#B9D8E8" stroke="#19283B" stroke-width="2"/>
-
-                    <path d="M187 130 V178 M155 154 H220
-                             M462 130 V178 M430 154 H495"
-                          stroke="#19283B" stroke-width="2"/>
-
-                    <text x="325" y="95" text-anchor="middle"
-                          font-size="20" fill="#E8D7B5"
-                          font-family="Georgia">
-                        UNIVERSITY
-                    </text>
-
-                    <path d="M65 205 V145 M65 165 L42 145
-                             M65 165 L88 145"
-                          stroke="#47765B" stroke-width="5" fill="none"/>
-
-                    <circle cx="65" cy="137" r="22" fill="#78A77C"/>
-
-                    <path d="M585 205 V145 M585 165 L562 145
-                             M585 165 L608 145"
-                          stroke="#47765B" stroke-width="5" fill="none"/>
-
-                    <circle cx="585" cy="137" r="22" fill="#78A77C"/>
-
-                </svg>
-
-                <figcaption>
-                    A self-created illustration representing university campus life.
-                </figcaption>
-
+        <div class="campus-gallery">
+            <figure>
+                <img src="images/campus1.jpeg"
+                     alt="Universiti Selangor campus view">
+                <figcaption>Universiti Selangor campus</figcaption>
             </figure>
 
-        </section>
+            <figure>
+                <img src="images/campus2.jpeg"
+                     alt="Another view of the UNISEL campus">
+                <figcaption>My university environment</figcaption>
+            </figure>
+        </div>
+    </section>
 
-    </main>
+    <section>
+        <h2>Weekly Lecture / Lab Timetable</h2>
 
-    <footer>
-        &copy; 2026 Vinothini Segaran. All Rights Reserved.
-    </footer>
+        <p>
+            This timetable provides an overview of my weekly
+            academic schedule and flexible study periods.
+        </p>
+
+        <div class="table-wrap">
+            <table class="campus-table">
+                <caption>My Weekly Class Timetable</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Day</th>
+                        <th scope="col">9–10 AM</th>
+                        <th scope="col">10–11 AM</th>
+                        <th scope="col">11 AM–12 PM</th>
+                        <th scope="col">12–1 PM</th>
+                        <th scope="col">1–2 PM</th>
+                        <th scope="col">2–3 PM</th>
+                        <th scope="col">3–4 PM</th>
+                        <th scope="col">4–5 PM</th>
+                        <th scope="col">5–6 PM</th>
+                        <th scope="col">6–7 PM</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <th scope="row">Monday</th>
+                        <td colspan="3" class="study">Free / Study</td>
+                        <td colspan="2" class="class">
+                            IAS1123<br>Programming Methodology
+                        </td>
+                        <td colspan="5" class="study">Free / Independent Study</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Tuesday</th>
+                        <td class="study">Free</td>
+                        <td class="class">FMS1113</td>
+                        <td class="class">Maths</td>
+                        <td colspan="4" class="study">Free / Study</td>
+                        <td class="class">MPU3152</td>
+                        <td class="class">Philosophy and Current Issues</td>
+                        <td class="study">Free</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Wednesday</th>
+                        <td colspan="2" class="class">
+                            IAS1233<br>Operating System
+                        </td>
+                        <td class="class">FMS1113</td>
+                        <td class="class">Maths</td>
+                        <td colspan="2" class="class">
+                            IAS1123<br>Programming Methodology
+                        </td>
+                        <td colspan="2" class="class">
+                            IAS1113<br>Introduction to Web Design
+                        </td>
+                        <td colspan="2" class="class">
+                            IAS1113<br>Introduction to Web Design
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Thursday</th>
+                        <td colspan="3" class="study">Free / Study</td>
+                        <td colspan="2" class="class">
+                            IAS1233<br>Operating System
+                        </td>
+                        <td colspan="2" class="class">
+                            ICS1113<br>Introduction to Computer Science
+                        </td>
+                        <td class="class">UCS1132<br>Principles of Big Data</td>
+                        <td class="class">Data Analysis with AI</td>
+                        <td class="study">Free</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Friday</th>
+                        <td colspan="6" class="study">Free / Independent Study</td>
+                        <td class="class">ICS1113<br>Introduction to Computer Science</td>
+                        <td colspan="3" class="study">Free Time</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <p>
+            <strong>Note:</strong> Free periods can be used for revision,
+            assignment discussions, study circles, breaks and independent learning.
+        </p>
+    </section>
+
+    <section>
+        <h2>Campus Activities</h2>
+
+        <p>
+            University activities provide opportunities to improve
+            communication, teamwork, leadership and personal development.
+        </p>
+
+        <div class="table-wrap">
+            <table class="campus-table">
+                <caption>My Campus Activities and Experiences</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Activity</th>
+                        <th scope="col">Date</th>
+                        <th scope="col">Role</th>
+                        <th scope="col">What I Learned</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>THE ENLIGHTEN MIND Forum (ENLIGHTEN360)</td>
+                        <td>11 October 2026</td>
+                        <td>Moderator and Team Leader</td>
+                        <td>
+                            Improved leadership, communication,
+                            teamwork and event management skills.
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>[Add a real campus activity]</td>
+                        <td>[Date]</td>
+                        <td>[Your role]</td>
+                        <td>[What you learned]</td>
+                    </tr>
+
+                    <tr>
+                        <td>[Add a real outdoor campus activity]</td>
+                        <td>[Date]</td>
+                        <td>[Your role]</td>
+                        <td>[What you learned]</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <p>
+            The activities listed above should reflect experiences
+            I have genuinely participated in.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 My Campus Life | UNISEL</p>
+</footer>
 
 </body>
 </html>
-```
-
