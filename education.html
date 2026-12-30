@@ -1,5 +1,4 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -9,153 +8,8 @@
 
     <title>Education - Vinothini Segaran</title>
 
-    <style>
-
-        /* General styling */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Segoe UI', Arial, sans-serif;
-            background-color: #F6F3ED;
-            color: #19283B;
-            line-height: 1.7;
-        }
-
-        /* Header */
-        header {
-            background-color: #101D30;
-            padding: 20px;
-            text-align: center;
-        }
-
-        header h1 {
-            color: #E8D7B5;
-            font-family: Georgia, serif;
-            font-size: 22px;
-            letter-spacing: 3px;
-        }
-
-        /* Navigation */
-        nav {
-            background-color: #101D30;
-            padding: 15px;
-            text-align: center;
-            border-top: 1px solid #344052;
-        }
-
-        nav a {
-            color: #E8E1D5;
-            text-decoration: none;
-            margin: 0 15px;
-            font-size: 14px;
-            transition: 0.3s;
-        }
-
-        nav a:hover {
-            color: #D6B77A;
-        }
-
-        /* Page introduction */
-        .hero {
-            text-align: center;
-            padding: 65px 20px 45px;
-        }
-
-        .subtitle {
-            color: #A48656;
-            font-size: 13px;
-            letter-spacing: 3px;
-            margin-bottom: 12px;
-        }
-
-        .hero h2 {
-            font-family: Georgia, serif;
-            font-size: 38px;
-            margin-bottom: 12px;
-        }
-
-        .hero p {
-            color: #68717C;
-            font-size: 15px;
-        }
-
-        /* Education timeline */
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 20px;
-        }
-
-        .education-card {
-            background-color: #FFFFFF;
-            padding: 30px;
-            margin-bottom: 25px;
-            border-radius: 10px;
-            border-left: 4px solid #A48656;
-            box-shadow: 0 5px 20px rgba(16, 29, 48, 0.06);
-            transition: 0.3s;
-        }
-
-        .education-card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 10px 25px rgba(16, 29, 48, 0.10);
-        }
-
-        .education-card h2 {
-            font-family: Georgia, serif;
-            color: #19283B;
-            font-size: 22px;
-            margin-bottom: 12px;
-        }
-
-        .education-card p {
-            color: #68717C;
-            font-size: 15px;
-            margin-bottom: 5px;
-        }
-
-        .year {
-            display: inline-block;
-            background-color: #F2EBDD;
-            color: #947343;
-            padding: 5px 14px;
-            border-radius: 20px;
-            font-size: 13px;
-            margin-bottom: 15px;
-        }
-
-        /* Footer */
-        footer {
-            background-color: #101D30;
-            color: #C7BDAE;
-            text-align: center;
-            padding: 25px;
-            margin-top: 40px;
-            font-size: 13px;
-        }
-
-        /* Mobile responsiveness */
-        @media (max-width: 600px) {
-
-            nav a {
-                display: inline-block;
-                margin: 6px 8px;
-            }
-
-            .hero h2 {
-                font-size: 30px;
-            }
-
-            .education-card {
-                padding: 22px;
-            }
-        }
-
-    </style>
+    <!-- External CSS stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
@@ -166,12 +20,13 @@
     </header>
 
     <!-- Navigation -->
-    <nav>
+    <nav class="site-nav">
         <a href="index.html">Home</a>
-        <a href="education.html">Education</a>
+        <a href="education.html" aria-current="page">Education</a>
         <a href="skills.html">Skills</a>
         <a href="projects.html">Projects</a>
         <a href="contact.html">Contact</a>
+        <a href="campus.html">CAMPUS</a>
     </nav>
 
     <!-- Page introduction -->
@@ -188,10 +43,10 @@
     </div>
 
     <!-- Education details -->
-    <div class="container">
+    <main class="container">
 
         <!-- University -->
-        <div class="education-card">
+        <section class="education-card">
 
             <span class="year">2026 - Present</span>
 
@@ -207,10 +62,10 @@
                 Currently Pursuing
             </p>
 
-        </div>
+        </section>
 
         <!-- STPM -->
-        <div class="education-card">
+        <section class="education-card">
 
             <span class="year">2024 - 2025</span>
 
@@ -226,10 +81,10 @@
                 SMK Taman Desa
             </p>
 
-        </div>
+        </section>
 
         <!-- SPM -->
-        <div class="education-card">
+        <section class="education-card">
 
             <span class="year">2023</span>
 
@@ -245,9 +100,9 @@
                 SMK Taman Desa 2
             </p>
 
-        </div>
+        </section>
 
-    </div>
+    </main>
 
     <!-- Footer -->
     <footer>
