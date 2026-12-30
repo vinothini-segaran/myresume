@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -7,202 +8,27 @@
 
     <title>Projects - Vinothini Segaran</title>
 
-    <style>
-
-        /* General styling */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Segoe UI', Arial, sans-serif;
-            background-color: #F6F3ED;
-            color: #19283B;
-            line-height: 1.7;
-        }
-
-        /* Header */
-        header {
-            background-color: #101D30;
-            padding: 20px;
-            text-align: center;
-        }
-
-        header h1 {
-            color: #E8D7B5;
-            font-family: Georgia, serif;
-            font-size: 22px;
-            letter-spacing: 3px;
-        }
-
-        /* Navigation */
-        nav {
-            background-color: #101D30;
-            padding: 15px;
-            text-align: center;
-            border-top: 1px solid #344052;
-        }
-
-        nav a {
-            color: #E8E1D5;
-            text-decoration: none;
-            margin: 0 15px;
-            font-size: 14px;
-            transition: 0.3s;
-        }
-
-        nav a:hover {
-            color: #D6B77A;
-        }
-
-        /* Page introduction */
-        .hero {
-            text-align: center;
-            padding: 65px 20px 45px;
-        }
-
-        .subtitle {
-            color: #A48656;
-            font-size: 13px;
-            letter-spacing: 3px;
-            margin-bottom: 12px;
-        }
-
-        .hero h2 {
-            font-family: Georgia, serif;
-            font-size: 40px;
-            margin-bottom: 12px;
-        }
-
-        .hero p {
-            color: #68717C;
-            font-size: 15px;
-        }
-
-        /* Project container */
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 20px;
-        }
-
-        /* Project cards */
-        .project-card {
-            background-color: #FFFFFF;
-            padding: 35px;
-            margin-bottom: 30px;
-            border-radius: 12px;
-            border-left: 4px solid #A48656;
-            box-shadow: 0 5px 20px rgba(16, 29, 48, 0.06);
-            transition: 0.3s;
-        }
-
-        .project-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 25px rgba(16, 29, 48, 0.10);
-        }
-
-        .project-number {
-            color: #A48656;
-            font-size: 13px;
-            letter-spacing: 2px;
-            margin-bottom: 12px;
-        }
-
-        .project-card h2 {
-            font-family: Georgia, serif;
-            color: #19283B;
-            font-size: 25px;
-            margin-bottom: 18px;
-        }
-
-        .project-card p {
-            color: #68717C;
-            font-size: 15px;
-            margin-bottom: 12px;
-        }
-
-        .project-card strong {
-            color: #19283B;
-        }
-
-        /* Highlighted project */
-        .featured-project {
-            background-color: #19283B;
-            border-left: 4px solid #D6B77A;
-        }
-
-        .featured-project h2 {
-            color: #F6F3ED;
-        }
-
-        .featured-project p {
-            color: #D7DCE3;
-        }
-
-        .featured-project strong {
-            color: #E8D7B5;
-        }
-
-        .participant-count {
-            color: #E8D7B5;
-            font-family: Georgia, serif;
-            font-size: 32px;
-            margin-top: 15px;
-        }
-
-        /* Footer */
-        footer {
-            background-color: #101D30;
-            color: #C7BDAE;
-            text-align: center;
-            padding: 25px;
-            margin-top: 40px;
-            font-size: 13px;
-        }
-
-        /* Mobile responsiveness */
-        @media (max-width: 600px) {
-
-            nav a {
-                display: inline-block;
-                margin: 6px 8px;
-            }
-
-            .hero h2 {
-                font-size: 32px;
-            }
-
-            .project-card {
-                padding: 25px;
-            }
-        }
-
-    </style>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-    <!-- Website header -->
     <header>
-        <h1>MY STUDENT PROFILE - LAB 2</h1>
+        <h1>MY STUDENT PROFILE</h1>
     </header>
 
-    <!-- Navigation -->
-    <nav>
+    <nav class="site-nav">
         <a href="index.html">Home</a>
         <a href="education.html">Education</a>
         <a href="skills.html">Skills</a>
-        <a href="projects.html">Projects</a>
+        <a href="projects.html" aria-current="page">Projects</a>
         <a href="contact.html">Contact</a>
+        <a href="campus.html">CAMPUS</a>
     </nav>
 
-    <!-- Page introduction -->
     <div class="hero">
 
-        <p class="subtitle">MY WORK & EXPERIENCE</p>
+        <p class="subtitle">MY WORK &amp; EXPERIENCE</p>
 
         <h2>Selected Projects</h2>
 
@@ -213,61 +39,61 @@
 
     </div>
 
-    <!-- Project details -->
-    <div class="container">
+    <main class="container">
 
-        <!-- Project 1 -->
-        <div class="project-card">
+        <div class="card-grid">
 
-            <p class="project-number">
-                PROJECT 01 | WEB DEVELOPMENT
-            </p>
+            <article class="card project-card">
 
-            <h2>HTML Student Profile</h2>
+                <p class="project-number">
+                    PROJECT 01 | WEB DEVELOPMENT
+                </p>
 
-            <p>
-                <strong>Role:</strong>
-                Designed and developed a personal webpage using HTML.
-            </p>
+                <h2>HTML Student Profile</h2>
 
-            <p>
-                <strong>Outcome:</strong>
-                Successfully created a webpage displaying my
-                personal information and profile picture.
-            </p>
+                <p>
+                    <strong>Role:</strong>
+                    Designed and developed a personal webpage using HTML.
+                </p>
+
+                <p>
+                    <strong>Outcome:</strong>
+                    Successfully created a webpage displaying my
+                    personal information and profile picture.
+                </p>
+
+            </article>
+
+            <article class="card project-card featured-project">
+
+                <p class="project-number">
+                    PROJECT 02 | UNIVERSITY EVENT
+                </p>
+
+                <h2>The Enlighten Mind Forum</h2>
+
+                <p>
+                    <strong>Role:</strong>
+                    Served as the moderator and team leader
+                    for a university forum project.
+                </p>
+
+                <p>
+                    <strong>Outcome:</strong>
+                    Successfully organised and conducted a
+                    university forum with 35 participants.
+                </p>
+
+                <div class="participant-count">
+                    35 Participants
+                </div>
+
+            </article>
 
         </div>
 
-        <!-- Project 2 -->
-        <div class="project-card featured-project">
+    </main>
 
-            <p class="project-number">
-                PROJECT 02 | UNIVERSITY EVENT
-            </p>
-
-            <h2>The Enlighten Mind Forum</h2>
-
-            <p>
-                <strong>Role:</strong>
-                Served as the moderator and team leader
-                for a university forum project.
-            </p>
-
-            <p>
-                <strong>Outcome:</strong>
-                Successfully organised and conducted a
-                university forum with 35 participants.
-            </p>
-
-            <div class="participant-count">
-                35 Participants
-            </div>
-
-        </div>
-
-    </div>
-
-    <!-- Footer -->
     <footer>
         &copy; 2026 Vinothini Segaran. All Rights Reserved.
     </footer>
