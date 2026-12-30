@@ -1,369 +1,255 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>My Campus Life | My Resume</title>
 
-    <style>
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background-color: #f7f5f0;
-            color: #263238;
-            line-height: 1.6;
-        }
-
-        header {
-            background-color: #172b4d;
-            color: white;
-            text-align: center;
-            padding: 35px 15px;
-        }
-
-        header h1 {
-            margin: 0;
-            font-size: 32px;
-        }
-
-        nav {
-            background-color: #243b5a;
-            padding: 14px;
-            text-align: center;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 0 12px;
-            font-weight: bold;
-        }
-
-        nav a:hover {
-            color: #e6c98b;
-        }
-
-        main {
-            max-width: 1100px;
-            margin: auto;
-            padding: 25px;
-        }
-
-        section {
-            background-color: white;
-            padding: 25px;
-            margin-bottom: 25px;
-            border-radius: 10px;
-            box-shadow: 0 3px 10px rgba(0,0,0,0.07);
-        }
-
-        h2 {
-            color: #172b4d;
-            border-bottom: 2px solid #c6a96b;
-            padding-bottom: 8px;
-        }
-
-        .table-wrap {
-            overflow-x: auto;
-        }
-
-        .campus-table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 15px;
-            min-width: 650px;
-        }
-
-        .campus-table caption {
-            font-weight: bold;
-            color: #172b4d;
-            padding: 10px;
-        }
-
-        .campus-table th,
-        .campus-table td {
-            border: 1px solid #d5d5d5;
-            padding: 12px;
-            text-align: center;
-        }
-
-        .campus-table thead {
-            background-color: #172b4d;
-            color: white;
-        }
-
-        .campus-table tbody th {
-            background-color: #e9edf3;
-            color: #172b4d;
-        }
-
-        .campus-table tbody tr:nth-child(even) {
-            background-color: #f8f8f8;
-        }
-
-        .class {
-            background-color: #e7edf7;
-        }
-
-        .study {
-            background-color: #f8efd9;
-        }
-
-        .campus-gallery {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 18px;
-            margin-top: 20px;
-        }
-
-        .campus-gallery figure {
-            flex: 1 1 300px;
-            margin: 0;
-        }
-
-        .campus-gallery img {
-            width: 100%;
-            height: 230px;
-            object-fit: cover;
-            border-radius: 10px;
-        }
-
-        figcaption {
-            text-align: center;
-            color: #555;
-            padding: 8px;
-            font-size: 14px;
-        }
-
-        footer {
-            background-color: #172b4d;
-            color: white;
-            text-align: center;
-            padding: 18px;
-        }
-
-        @media (max-width: 600px) {
-            nav a {
-                display: inline-block;
-                margin: 6px;
-            }
-
-            main {
-                padding: 12px;
-            }
-
-            section {
-                padding: 15px;
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-<header>
-    <h1>My Campus Life</h1>
-    <p>My learning journey at Universiti Selangor (UNISEL)</p>
-</header>
+    <!-- Website header -->
+    <header>
+        <h1>MY STUDENT PROFILE</h1>
+        <p>My learning journey at Universiti Selangor (UNISEL)</p>
+    </header>
 
-<nav>
-    <a href="index.html">Home</a>
-    <a href="education.html">Education</a>
-    <a href="skills.html">Skills</a>
-    <a href="projects.html">Projects</a>
-    <a href="contact.html">Contact</a>
-    <a href="campus.html">CAMPUS</a>
-</nav>
+    <!-- Navigation -->
+    <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="education.html">Education</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+        <a href="campus.html" aria-current="page">CAMPUS</a>
+    </nav>
 
-<main>
+    <main>
 
-    <section>
-        <h2>Welcome to My Campus Life</h2>
-        <p>
-            Campus life is an important part of my university journey.
-            As a Bachelor of Computer Science (Hons) student at UNISEL,
-            I spend my time attending classes, learning new subjects
-            and developing my knowledge and skills.
-        </p>
+        <!-- Campus introduction and gallery -->
+        <section>
+            <h2>Welcome to My Campus Life</h2>
 
-        <div class="campus-gallery">
-            <figure>
-                <img src="images/campus1.jpeg"
-                     alt="Universiti Selangor campus view">
-                <figcaption>Universiti Selangor campus</figcaption>
-            </figure>
+            <p>
+                Campus life is an important part of my university journey.
+                As a Bachelor of Computer Science (Hons) student at UNISEL,
+                I spend my time attending classes, learning new subjects
+                and developing my knowledge and skills.
+            </p>
 
-            <figure>
-                <img src="images/campus2.jpeg"
-                     alt="Another view of the UNISEL campus">
-                <figcaption>My university environment</figcaption>
-            </figure>
-        </div>
-    </section>
+            <div class="campus-gallery">
 
-    <section>
-        <h2>Weekly Lecture / Lab Timetable</h2>
+                <figure>
+                    <img src="images/campus1.jpeg"
+                         alt="Universiti Selangor campus view">
+                    <figcaption>Universiti Selangor campus</figcaption>
+                </figure>
 
-        <p>
-            This timetable provides an overview of my weekly
-            academic schedule and flexible study periods.
-        </p>
+                <figure>
+                    <img src="images/campus2.jpeg"
+                         alt="Another view of the UNISEL campus">
+                    <figcaption>My university environment</figcaption>
+                </figure>
 
-        <div class="table-wrap">
-            <table class="campus-table">
-                <caption>My Weekly Class Timetable</caption>
+            </div>
+        </section>
 
-                <thead>
-                    <tr>
-                        <th scope="col">Day</th>
-                        <th scope="col">9–10 AM</th>
-                        <th scope="col">10–11 AM</th>
-                        <th scope="col">11 AM–12 PM</th>
-                        <th scope="col">12–1 PM</th>
-                        <th scope="col">1–2 PM</th>
-                        <th scope="col">2–3 PM</th>
-                        <th scope="col">3–4 PM</th>
-                        <th scope="col">4–5 PM</th>
-                        <th scope="col">5–6 PM</th>
-                        <th scope="col">6–7 PM</th>
-                    </tr>
-                </thead>
+        <!-- Weekly timetable -->
+        <section>
+            <h2>Weekly Lecture / Lab Timetable</h2>
 
-                <tbody>
-                    <tr>
-                        <th scope="row">Monday</th>
-                        <td colspan="3" class="study">Free / Study</td>
-                        <td colspan="2" class="class">
-                            IAS1123<br>Programming Methodology
-                        </td>
-                        <td colspan="5" class="study">Free / Independent Study</td>
-                    </tr>
+            <p>
+                This timetable provides an overview of my weekly
+                academic schedule and flexible study periods.
+            </p>
 
-                    <tr>
-                        <th scope="row">Tuesday</th>
-                        <td class="study">Free</td>
-                        <td class="class">FMS1113</td>
-                        <td class="class">Maths</td>
-                        <td colspan="4" class="study">Free / Study</td>
-                        <td class="class">MPU3152</td>
-                        <td class="class">Philosophy and Current Issues</td>
-                        <td class="study">Free</td>
-                    </tr>
+            <div class="table-wrap">
 
-                    <tr>
-                        <th scope="row">Wednesday</th>
-                        <td colspan="2" class="class">
-                            IAS1233<br>Operating System
-                        </td>
-                        <td class="class">FMS1113</td>
-                        <td class="class">Maths</td>
-                        <td colspan="2" class="class">
-                            IAS1123<br>Programming Methodology
-                        </td>
-                        <td colspan="2" class="class">
-                            IAS1113<br>Introduction to Web Design
-                        </td>
-                        <td colspan="2" class="class">
-                            IAS1113<br>Introduction to Web Design
-                        </td>
-                    </tr>
+                <table class="campus-table">
 
-                    <tr>
-                        <th scope="row">Thursday</th>
-                        <td colspan="3" class="study">Free / Study</td>
-                        <td colspan="2" class="class">
-                            IAS1233<br>Operating System
-                        </td>
-                        <td colspan="2" class="class">
-                            ICS1113<br>Introduction to Computer Science
-                        </td>
-                        <td class="class">UCS1132<br>Principles of Big Data</td>
-                        <td class="class">Data Analysis with AI</td>
-                        <td class="study">Free</td>
-                    </tr>
+                    <caption>My Weekly Class Timetable</caption>
 
-                    <tr>
-                        <th scope="row">Friday</th>
-                        <td colspan="6" class="study">Free / Independent Study</td>
-                        <td class="class">ICS1113<br>Introduction to Computer Science</td>
-                        <td colspan="3" class="study">Free Time</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day</th>
+                            <th scope="col">9–10 AM</th>
+                            <th scope="col">10–11 AM</th>
+                            <th scope="col">11 AM–12 PM</th>
+                            <th scope="col">12–1 PM</th>
+                            <th scope="col">1–2 PM</th>
+                            <th scope="col">2–3 PM</th>
+                            <th scope="col">3–4 PM</th>
+                            <th scope="col">4–5 PM</th>
+                            <th scope="col">5–6 PM</th>
+                            <th scope="col">6–7 PM</th>
+                        </tr>
+                    </thead>
 
-        <p>
-            <strong>Note:</strong> Free periods can be used for revision,
-            assignment discussions, study circles, breaks and independent learning.
-        </p>
-    </section>
+                    <tbody>
 
-    <section>
-        <h2>Campus Activities</h2>
+                        <tr>
+                            <th scope="row">Monday</th>
+                            <td colspan="3" class="study">Free / Study</td>
+                            <td colspan="2" class="class">
+                                IAS1123<br>Programming Methodology
+                            </td>
+                            <td colspan="5" class="study">
+                                Free / Independent Study
+                            </td>
+                        </tr>
 
-        <p>
-            University activities provide opportunities to improve
-            communication, teamwork, leadership and personal development.
-        </p>
+                        <tr>
+                            <th scope="row">Tuesday</th>
+                            <td class="study">Free</td>
+                            <td class="class">FMS1113</td>
+                            <td class="class">Maths</td>
+                            <td colspan="4" class="study">Free / Study</td>
+                            <td class="class">MPU3152</td>
+                            <td class="class">
+                                Philosophy and Current Issues
+                            </td>
+                            <td class="study">Free</td>
+                        </tr>
 
-        <div class="table-wrap">
-            <table class="campus-table">
-                <caption>My Campus Activities and Experiences</caption>
+                        <tr>
+                            <th scope="row">Wednesday</th>
+                            <td colspan="2" class="class">
+                                IAS1233<br>Operating System
+                            </td>
+                            <td class="class">FMS1113</td>
+                            <td class="class">Maths</td>
+                            <td colspan="2" class="class">
+                                IAS1123<br>Programming Methodology
+                            </td>
+                            <td colspan="2" class="class">
+                                IAS1113<br>Introduction to Web Design
+                            </td>
+                            <td colspan="2" class="class">
+                                IAS1113<br>Introduction to Web Design
+                            </td>
+                        </tr>
 
-                <thead>
-                    <tr>
-                        <th scope="col">Activity</th>
-                        <th scope="col">Date</th>
-                        <th scope="col">Role</th>
-                        <th scope="col">What I Learned</th>
-                    </tr>
-                </thead>
+                        <tr>
+                            <th scope="row">Thursday</th>
+                            <td colspan="3" class="study">Free / Study</td>
+                            <td colspan="2" class="class">
+                                IAS1233<br>Operating System
+                            </td>
+                            <td colspan="2" class="class">
+                                ICS1113<br>Introduction to Computer Science
+                            </td>
+                            <td class="class">
+                                UCS1132<br>Principles of Big Data
+                            </td>
+                            <td class="class">Data Analysis with AI</td>
+                            <td class="study">Free</td>
+                        </tr>
 
-                <tbody>
-                    <tr>
-                        <td>THE ENLIGHTEN MIND Forum (ENLIGHTEN360)</td>
-                        <td>11 October 2026</td>
-                        <td>Moderator and Team Leader</td>
-                        <td>
-                            Improved leadership, communication,
-                            teamwork and event management skills.
-                        </td>
-                    </tr>
+                        <tr>
+                            <th scope="row">Friday</th>
+                            <td colspan="6" class="study">
+                                Free / Independent Study
+                            </td>
+                            <td class="class">
+                                ICS1113<br>Introduction to Computer Science
+                            </td>
+                            <td colspan="3" class="study">Free Time</td>
+                        </tr>
 
-                    <tr>
-    <td>Group Study Session</td>
-    <td>2026</td>
-    <td>Participant</td>
-    <td>Improved my understanding of course topics through discussion and collaboration with classmates.</td>
-</tr>
+                    </tbody>
 
-<tr>
-    <td>Campus Exploration</td>
-    <td>2026</td>
-    <td>Participant</td>
-    <td>Explored the campus environment and became more familiar with university facilities.</td>
-</tr>
-                    
-                </tbody>
-            </table>
-        </div>
+                </table>
 
-        <p>
-            The activities listed above should reflect experiences
-            I have genuinely participated in.
-        </p>
-    </section>
+            </div>
 
-</main>
+            <p>
+                <strong>Note:</strong> Free periods can be used for revision,
+                assignment discussions, study circles, breaks and independent learning.
+            </p>
 
-<footer>
-    <p>&copy; 2026 My Campus Life | UNISEL</p>
-</footer>
+        </section>
+
+        <!-- Campus activities -->
+        <section>
+
+            <h2>Campus Activities</h2>
+
+            <p>
+                University activities provide opportunities to improve
+                communication, teamwork, leadership and personal development.
+            </p>
+
+            <div class="table-wrap">
+
+                <table class="campus-table">
+
+                    <caption>My Campus Activities and Experiences</caption>
+
+                    <thead>
+                        <tr>
+                            <th scope="col">Activity</th>
+                            <th scope="col">Date</th>
+                            <th scope="col">Role</th>
+                            <th scope="col">What I Learned</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>THE ENLIGHTEN MIND Forum (ENLIGHTEN360)</td>
+                            <td>11 October 2026</td>
+                            <td>Moderator and Team Leader</td>
+                            <td>
+                                Improved leadership, communication,
+                                teamwork and event management skills.
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Group Study Session</td>
+                            <td>2026</td>
+                            <td>Participant</td>
+                            <td>
+                                Improved my understanding of course topics
+                                through discussion and collaboration with classmates.
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Campus Exploration</td>
+                            <td>2026</td>
+                            <td>Participant</td>
+                            <td>
+                                Explored the campus environment and became
+                                more familiar with university facilities.
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <p>
+                The activities listed above should reflect experiences
+                I have genuinely participated in.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Vinothini Segaran. All Rights Reserved.</p>
+    </footer>
 
 </body>
 </html>
