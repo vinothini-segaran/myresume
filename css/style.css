@@ -1,1 +1,147 @@
 
+/* GENERAL WEBSITE DESIGN */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    margin: 0;
+    background-color: #f4f1ed;
+    color: #333333;
+}
+
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 25px;
+}
+
+h1, h2, h3 {
+    color: #263b50;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* NAVIGATION BAR */
+.site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    background-color: #263b50;
+    padding: 15px;
+    justify-content: center;
+}
+
+.site-nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+}
+
+.site-nav a:hover,
+.site-nav a[aria-current="page"] {
+    background-color: #b89b72;
+    color: #ffffff;
+}
+
+.site-nav a:focus-visible {
+    outline: 3px solid #e8c98e;
+}
+
+/* CONTENT SECTIONS */
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+/* PROFILE IMAGE */
+.profile-img {
+    width: 180px;
+    border-radius: 50%;
+    border: 4px solid #b89b72;
+}
+
+/* RESPONSIVE CARDS */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.10);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+/* CAMPUS TABLES */
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+}
+
+th, td {
+    border: 1px solid #d5d0c8;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #263b50;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f4f1ed;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+@media (max-width: 600px) {
+
+    main {
+        padding: 12px;
+        margin: 10px auto;
+    }
+
+    .site-nav {
+        flex-direction: column;
+    }
+
+    .site-nav a {
+        text-align: center;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 15px;
+    }
+}
+
